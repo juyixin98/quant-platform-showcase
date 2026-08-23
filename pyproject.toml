@@ -1,0 +1,24 @@
+[project]
+name = "quant-platform-showcase"
+version = "1.0.0"
+description = "Sanitized Python showcase for risk-gated and auditable order workflows"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "QLLM Showcase Contributors" }]
+dependencies = []
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["quant_showcase*"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+
